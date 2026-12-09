@@ -83,8 +83,7 @@ textarea{min-height:100px;resize:vertical}.contact-form button{width:100%}
 .review-box{text-align:center;max-width:650px;margin:auto;background:#0d1424;border:1px solid #1b2a43;padding:30px;border-radius:12px}
 .review-box p{color:var(--muted);font-size:14px;line-height:1.8;margin-top:12px}
 footer{padding:30px 0;text-align:center;border-top:1px solid #17243a;color:var(--muted);font-size:12px;line-height:2}
-
-.whatsapp{position:fixed;right:20px;bottom:22px;z-index:900;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#0dcc76;color:white;font-size:26px}
+  .whatsapp{position:fixed;right:20px;bottom:22px;z-index:900;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#0dcc76;color:white;font-size:26px}
 .popup-overlay{display:none;position:fixed;inset:0;z-index:2000;background:#000b;align-items:center;justify-content:center;padding:20px}
 .popup{width:100%;max-width:390px;background:#101a2d;border:1px solid var(--cyan);border-radius:14px;padding:30px;text-align:center;position:relative}
 .popup p{color:var(--muted);font-size:14px;line-height:1.7;margin-top:12px}
@@ -156,7 +155,7 @@ header{background:#090a18ee;border-bottom-color:#39305a}
 <a href="#home" class="logo"><div class="logo-icon"><span>V</span></div><div>VERTEX<span class="gradient">WEB.DEV</span></div></a>
 <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
 <nav class="nav-links" id="navLinks">
-<a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#pricing">PRICING</a><a href="#work">OUR WORK</a><a href="#appStore">APP STORE</a><a href="#team">TEAM</a><a href="#contact">CONTACT</a><a href="https://www.instagram.com/vertex.web.dev/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="#" id="adminNav">ADMIN</a>
+<a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#pricing">PRICING</a><a href="#work">OUR WORK</a><a href="#apps">APP STORE</a><a href="#team">TEAM</a><a href="#contact">CONTACT</a><a href="https://www.instagram.com/vertex.web.dev/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
 </nav></div></header>
 <div class="promo-strip"><span class="promo-pulse">✦</span> LAUNCH OFFER — FIRST 5 CLIENTS GET <strong>$5 OFF</strong> THEIR FIRST PROJECT <span class="promo-pulse">✦</span></div>
 <main id="mainSite">
@@ -164,7 +163,7 @@ header{background:#090a18ee;border-bottom-color:#39305a}
 <div class="tag">// DIGITAL INNOVATION STUDIO</div>
 <h1 id="heroHeading">BUILD YOUR<br><span class="gradient">DIGITAL FUTURE.</span></h1>
 <p id="heroDescription">We transform your ideas into powerful digital experiences. From professional websites to custom digital solutions, we help your vision move forward.</p>
-<div class="buttons"><a class="btn btn-primary" href="#contact">START YOUR PROJECT ↗</a><a class="btn btn-outline" href="#work">EXPLORE WORK</a><a class="btn btn-outline" href="#playStore" id="explorePlayStoreBtn">EXPLORE PLAY STORE ↗</a></div>
+<div class="buttons"><a class="btn btn-primary" href="#contact">START YOUR PROJECT ↗</a><a class="btn btn-outline" href="#work">EXPLORE WORK</a><a class="btn btn-outline" href="#apps" id="explorePlayStoreBtn">EXPLORE PLAY STORE ↗</a></div>
 </div></div></section>
 <section class="section" id="services"><div class="container">
 <div class="section-title"><span>// WHAT WE DO</span><h2>Our <span class="gradient">Services.</span></h2><p>Digital solutions designed around your ideas.</p></div>
@@ -257,8 +256,8 @@ header{background:#090a18ee;border-bottom-color:#39305a}
 <div id="adminStoreGames" style="margin-top:20px"></div>
 <p class="notice">Game posters and uploaded APK files are saved in this browser using local browser storage. To share uploads with every visitor/device, connect a secure server or cloud storage backend. Poster image limit: 1.5 MB.</p>
 <p class="notice">This adds an APK download listing to this website. It does not submit the app to Google Play. Use a trusted HTTPS file link and only publish apps you have permission to distribute.</p>
-                                                                     </div>
-                                                                     <div class="admin-panel" id="storiesPanel"><h3>Upload Story PDF + MCQ Quiz</h3><p class="notice">Upload a PDF and add MCQs as JSON. Each correct answer gives readers 10 points. Answer index starts at 0.</p><form id="storyForm" style="margin-top:15px"><label for="storyName">Story Title</label><input id="storyName" required placeholder="Example: The Brave Student"><label for="storyDesc">Story Description</label><textarea id="storyDesc" placeholder="Short story summary"></textarea><label for="storyPdfFile">Story PDF</label><input id="storyPdfFile" type="file" accept="application/pdf,.pdf" required><label for="storyQuestions">MCQ Questions (JSON)</label><textarea id="storyQuestions" required style="min-height:180px" placeholder='[{"question":"Who is the main character?","options":["Aman","Ravi","Mohan","Raju"],"answer":0}]'></textarea><button class="btn btn-primary" type="submit">PUBLISH STORY</button></form><div id="adminStories" style="margin-top:20px"></div><p class="notice">PDF files and story quizzes are stored in this browser. For all visitors/devices to access the same uploads, a shared backend/cloud database is required.</p></div>
+  </div>
+  <div class="admin-panel" id="storiesPanel"><h3>Upload Story PDF + MCQ Quiz</h3><p class="notice">Upload a PDF and add MCQs as JSON. Each correct answer gives readers 10 points. Answer index starts at 0.</p><form id="storyForm" style="margin-top:15px"><label for="storyName">Story Title</label><input id="storyName" required placeholder="Example: The Brave Student"><label for="storyDesc">Story Description</label><textarea id="storyDesc" placeholder="Short story summary"></textarea><label for="storyPdfFile">Story PDF</label><input id="storyPdfFile" type="file" accept="application/pdf,.pdf" required><label for="storyQuestions">MCQ Questions (JSON)</label><textarea id="storyQuestions" required style="min-height:180px" placeholder='[{"question":"Who is the main character?","options":["Aman","Ravi","Mohan","Raju"],"answer":0}]'></textarea><button class="btn btn-primary" type="submit">PUBLISH STORY</button></form><div id="adminStories" style="margin-top:20px"></div><p class="notice">PDF files and story quizzes are stored in this browser. For all visitors/devices to access the same uploads, a shared backend/cloud database is required.</p></div>
 <div class="admin-panel" id="websitePanel"><h3>Website Settings</h3>
 <form id="settingsForm" style="margin-top:15px"><label for="settingHeading">Hero Heading</label><input id="settingHeading" required><label for="settingDescription">Hero Description</label><textarea id="settingDescription" required></textarea><button class="btn btn-primary" type="submit">SAVE WEBSITE SETTINGS</button></form>
 <p class="notice">Changes are saved only in this browser. Other visitors' devices will not automatically receive these changes without a shared database/backend.</p>
@@ -302,8 +301,8 @@ document.getElementById('explorePlayStoreBtn').addEventListener('click',openPlay
 (function(){
 "use strict";
 const $=id=>document.getElementById(id);
-const ADMIN_ID="nexura_studio-2";
-const ADMIN_PASSWORD="andaman nikobar";
+// Static GitHub Pages cannot securely authenticate administrators.
+// The former client-side credentials have been removed; use server-side auth for an admin portal.
 const KEYS={enquiries:"vertexEnquiries",projects:"vertexProjects",settings:"vertexSettings",apps:"vertexApps"};
 function read(key,fallback){try{const value=localStorage.getItem(key);return value===null?fallback:JSON.parse(value)}catch(e){return fallback}}
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch(e){alert("Could not save data in this browser.");return false}}
@@ -368,12 +367,12 @@ $("mainSite").style.display="none";$("admin").style.display="block";window.scrol
 $("loginBox").style.display="block";$("dashboard").style.display="none";$("loginMessage").textContent="";
 }
 function showWebsite(){ $("admin").style.display="none";$("mainSite").style.display="block";window.scrollTo(0,0)}
-$("adminNav").addEventListener("click",e=>{e.preventDefault();showAdmin()});
+const adminNav=$("adminNav"); if(adminNav) adminNav.addEventListener("click",e=>{e.preventDefault();showAdmin()});
 $("backBtn").addEventListener("click",showWebsite);
 $("loginBtn").addEventListener("click",()=>{
-const id=$("adminId").value.trim().toLowerCase(),password=$("adminPassword").value.trim();
-if(id===ADMIN_ID.toLowerCase()&&password===ADMIN_PASSWORD){
-  $("loginMessage").textContent="";$("loginBox").style.display="none";$("dashboard").style.display="block";
+  const id=$("adminId").value.trim().toLowerCase(),password=$("adminPassword").value.trim();
+if(false){ // Disabled: client-side authentication is not secure on a public static website.
+$("loginMessage").textContent="";$("loginBox").style.display="none";$("dashboard").style.display="block";
 $("loggedAdmin").textContent=$("adminName").value;renderAdmin();applySettings();
 }else{$("loginMessage").textContent="Incorrect Admin ID or password."}
 });
@@ -440,10 +439,11 @@ function renderAdminStoreGames(){
   toggle.addEventListener("click",()=>{
    if(game.kind==='default'){let ids=[];try{ids=JSON.parse(localStorage.getItem('vertexPlayHiddenDefaults')||'[]')}catch(e){}ids=game.visible===false?ids.filter(x=>x!==game.id):[...new Set([...ids,game.id])];localStorage.setItem('vertexPlayHiddenDefaults',JSON.stringify(ids));}
    else if(game.kind==='app'){const list=(()=>{try{return JSON.parse(localStorage.getItem(KEYS.apps)||'[]')}catch(e){return []}})();const item=list.find(x=>String(x.id)===String(game.id.replace('published-','')));if(item)item.visible=item.visible===false;localStorage.setItem(KEYS.apps,JSON.stringify(list));}
-   else {const list=(()=>{try{return JSON.parse(localStorage.getItem('vertexPlayGamesV2')||'[]')}catch(e){return []}})();const item=list.find(x=>String(x.id)===String(game.id));if(item)item.visible=item.visible===false;localStorage.setItem('vertexPlayGamesV2',JSON.stringify(list));}
+
+                             else {const list=(()=>{try{return JSON.parse(localStorage.getItem('vertexPlayGamesV2')||'[]')}catch(e){return []}})();const item=list.find(x=>String(x.id)===String(game.id));if(item)item.visible=item.visible===false;localStorage.setItem('vertexPlayGamesV2',JSON.stringify(list));}
    renderAdminStoreGames();
   });
-     const del=document.createElement("button");del.className="small-btn danger";del.textContent=game.kind==='default'?'REMOVE GAME':game.kind==='app'?'REMOVE APP':'REMOVE GAME';
+  const del=document.createElement("button");del.className="small-btn danger";del.textContent=game.kind==='default'?'REMOVE GAME':game.kind==='app'?'REMOVE APP':'REMOVE GAME';
   del.addEventListener("click",()=>{if(!confirm("Remove this listing from Play Store?"))return;
    if(game.kind==='default'){let ids=[];try{ids=JSON.parse(localStorage.getItem('vertexPlayHiddenDefaults')||'[]')}catch(e){}localStorage.setItem('vertexPlayHiddenDefaults',JSON.stringify([...new Set([...ids,game.id])]));}
    else if(game.kind==='app'){const id=game.id.replace('published-','');const list=(()=>{try{return JSON.parse(localStorage.getItem(KEYS.apps)||'[]')}catch(e){return []}})();localStorage.setItem(KEYS.apps,JSON.stringify(list.filter(x=>String(x.id)!==String(id))));}
@@ -490,8 +490,8 @@ $("storeGameForm").addEventListener("submit",async e=>{
  const reader=new FileReader();reader.onload=async()=>{
   const gameId="admin-game-"+Date.now()+"-"+Math.random().toString(36).slice(2);
   try{
-   if(apkFile){const db=await new Promise((resolve,reject)=>{const req=indexedDB.open('vertexPlayFiles',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('apks'))req.result.createObjectStore('apks')};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});await new Promise((resolve,reject)=>{const tx=db.transaction('apks','readwrite');tx.objectStore('apks').put({blob:apkFile,name:apkFile.name,type:apkFile.type||'application/vnd.android.package-archive'},gameId);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});}
-       let games=[];try{games=JSON.parse(localStorage.getItem("vertexPlayGamesV2")||"[]")}catch(err){games=[]}if(!Array.isArray(games))games=[];
+       if(apkFile){const db=await new Promise((resolve,reject)=>{const req=indexedDB.open('vertexPlayFiles',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('apks'))req.result.createObjectStore('apks')};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});await new Promise((resolve,reject)=>{const tx=db.transaction('apks','readwrite');tx.objectStore('apks').put({blob:apkFile,name:apkFile.name,type:apkFile.type||'application/vnd.android.package-archive'},gameId);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});}
+   let games=[];try{games=JSON.parse(localStorage.getItem("vertexPlayGamesV2")||"[]")}catch(err){games=[]}if(!Array.isArray(games))games=[];
    games.push({id:gameId,name:$("storeGameName").value.trim(),category:$("storeGameCategory").value,description:$("storeGameDescription").value.trim(),logo:reader.result,emoji:"🎮",color:"linear-gradient(135deg,#312e81,#0891b2)",apk:"",apkId:apkFile?gameId:"",visible:true});
    localStorage.setItem("vertexPlayGamesV2",JSON.stringify(games));$("storeGameForm").reset();renderAdminStoreGames();alert(apkFile?"Game and APK file uploaded successfully in this browser.":"Coming Soon game and poster added successfully.");
   }catch(err){alert("Upload could not be saved. Check available browser storage and try a smaller APK file.")}
@@ -538,7 +538,8 @@ if(cookieDismiss)cookieDismiss.addEventListener("click",()=>{localStorage.setIte
 <h2>Contact</h2><p>Email: <a href="mailto:gauravsingh8299430@gmail.com">gauravsingh8299430@gmail.com</a><br>WhatsApp: <a href="https://wa.me/918299430855" target="_blank" rel="noopener noreferrer">+91 8299430855</a><br>Instagram: <a href="https://www.instagram.com/vertex.web.dev/" target="_blank" rel="noopener noreferrer">@vertex.web.dev</a></p>
 <p class="muted"><a href="index.html">Return to VERTEXWEB.DEV</a></p>
 </main></body></html>
-<!doctype html>
+
+                              <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -558,7 +559,7 @@ if(cookieDismiss)cookieDismiss.addEventListener("click",()=>{localStorage.setIte
 <h2>Changes and contact</h2><p>We may update this policy when the site or applicable requirements change. For privacy questions, contact <a href="mailto:gauravsingh8299430@gmail.com">gauravsingh8299430@gmail.com</a>.</p>
 <p class="muted"><a href="index.html">Return to VERTEXWEB.DEV</a></p>
 </main></body></html>
-<!doctype html>
+  <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -595,9 +596,7 @@ if(cookieDismiss)cookieDismiss.addEventListener("click",()=>{localStorage.setIte
 <h2>Contact</h2><p>For questions about this website, email <a href="mailto:gauravsingh8299430@gmail.com">gauravsingh8299430@gmail.com</a>.</p>
 <p class="muted"><a href="index.html">Return to VERTEXWEB.DEV</a></p>
 </main></body></html>
-
-
-                        <!doctype html>
+  <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -617,8 +616,8 @@ if(cookieDismiss)cookieDismiss.addEventListener("click",()=>{localStorage.setIte
   <url><loc>https://vertexzone.github.io/terms.html</loc></url>
   <url><loc>https://vertexzone.github.io/disclaimer.html</loc></url>
   <url><loc>https://vertexzone.github.io/sitemap.html</loc></url>
-</urlset>
-User-agent: *
+    </urlset>
+    User-agent: *
 Allow: /
 
 Sitemap: https://vertexzone.github.io/sitemap.xml
